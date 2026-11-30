@@ -1,0 +1,10 @@
+{
+  "name": "Open Settings",
+  "short_description": "Open Roam's Settings panel with Cmd+, (Ctrl+, on Windows/Linux), like any other desktop app. Press again to close.",
+  "author": "qcrao",
+  "tags": ["settings", "hotkeys", "productivity"],
+  "source_url": "https://github.com/qcrao/roam-open-settings",
+  "source_repo": "https://github.com/qcrao/roam-open-settings.git",
+  "source_commit": "5c3dfdbf2d006fe567d8f5bbdc50eba6963012c7",
+  "stripe_account": "acct_1PJTCpQd6q6JNEre"
+}
