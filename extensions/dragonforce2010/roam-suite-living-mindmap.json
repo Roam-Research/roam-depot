@@ -1,0 +1,14 @@
+{
+  "name": "Roam Suite: Living Mindmap & PDF",
+  "short_description": "{{mindmap}} turns a block into an editable mind map inside your page (keyboard, drag, undo). Plus PDF export with real, searchable text.",
+  "author": "Michael Zhang",
+  "tags": [
+    "mindmap",
+    "outline",
+    "pdf",
+    "export"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-suite-living-mindmap",
+  "source_repo": "https://github.com/dragonforce2010/roam-suite-living-mindmap.git",
+  "source_commit": "a7e53cd73bae8622431ea205e0d6f513f8b60177"
+}

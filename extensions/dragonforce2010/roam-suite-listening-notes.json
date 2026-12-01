@@ -1,0 +1,14 @@
+{
+  "name": "Roam Suite: Listening Notes",
+  "short_description": "Take notes while you listen: a docked player for YouTube, podcasts and audio; one shortcut drops a replayable timestamp into the block you are typing.",
+  "author": "Michael Zhang",
+  "tags": [
+    "audio",
+    "youtube",
+    "podcast",
+    "notes"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-suite-listening-notes",
+  "source_repo": "https://github.com/dragonforce2010/roam-suite-listening-notes.git",
+  "source_commit": "bea3e40829dc1ff33009d839043f2961a9328e4b"
+}
