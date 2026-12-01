@@ -1,0 +1,13 @@
+{
+  "name": "Roam Suite: Metrics",
+  "short_description": "Track numeric metrics and habits from ordinary blocks: units, daily goals, weekly/monthly charts and tables, with missing or invalid values reported instead of guessed.",
+  "author": "Michael Zhang",
+  "tags": [
+    "metrics",
+    "habits",
+    "tracking"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-suite-metrics",
+  "source_repo": "https://github.com/dragonforce2010/roam-suite-metrics.git",
+  "source_commit": "5caffd2620571d91a5f84b4a93ea552f95edb580"
+}

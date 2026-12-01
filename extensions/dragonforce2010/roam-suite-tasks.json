@@ -1,0 +1,14 @@
+{
+  "name": "Roam Suite: Tasks",
+  "short_description": "Aggregated task list with filters, a day/week agenda with drag-to-schedule, and an activity heatmap for created, edited and completed work.",
+  "author": "Michael Zhang",
+  "tags": [
+    "tasks",
+    "agenda",
+    "calendar",
+    "heatmap"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-suite-tasks",
+  "source_repo": "https://github.com/dragonforce2010/roam-suite-tasks.git",
+  "source_commit": "0da09ecd709cc8ae405fed38b9de8ac750a5a8a5"
+}

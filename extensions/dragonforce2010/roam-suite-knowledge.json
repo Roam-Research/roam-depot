@@ -1,0 +1,14 @@
+{
+  "name": "Roam Suite: Knowledge",
+  "short_description": "Mind map of a page or block (KaTeX, tables, block refs, SVG export), tag browser with counts, Markdown/native table editor, and paginated PDF export.",
+  "author": "Michael Zhang",
+  "tags": [
+    "mindmap",
+    "tags",
+    "table",
+    "pdf"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-suite-knowledge",
+  "source_repo": "https://github.com/dragonforce2010/roam-suite-knowledge.git",
+  "source_commit": "f80e7a1ef729d66519e216d05b42c159d08cd2d1"
+}

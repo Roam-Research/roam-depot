@@ -1,0 +1,14 @@
+{
+  "name": "Roam Suite: Navigation",
+  "short_description": "Journal calendar with month/year jump, bullet threading for the focused block, persistent page tabs with pinning, and compact/readable-width/wide-search UI toggles.",
+  "author": "Michael Zhang",
+  "tags": [
+    "calendar",
+    "tabs",
+    "navigation",
+    "ui"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-suite-navigation",
+  "source_repo": "https://github.com/dragonforce2010/roam-suite-navigation.git",
+  "source_commit": "390c66fabd8d13205ef549b5abf1f2bba02c1d12"
+}
