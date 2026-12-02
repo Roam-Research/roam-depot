@@ -1,14 +1,14 @@
 {
   "name": "Roam Suite: Graph Doctor",
-  "short_description": "A health score for your graph: merge duplicate page spellings, remove broken block references, tag inventory. Every fix is previewed and undoable.",
+  "short_description": "Keep your graph healthy where you write: problems show under the page title, a keyboard review queue with a diff for every fix, a spelling guard for new variant pages, unlinked mentions. Every change is undoable.",
   "author": "Michael Zhang",
   "tags": [
     "maintenance",
     "duplicates",
     "broken links",
-    "tags"
+    "unlinked mentions"
   ],
   "source_url": "https://github.com/dragonforce2010/roam-suite-graph-doctor",
   "source_repo": "https://github.com/dragonforce2010/roam-suite-graph-doctor.git",
-  "source_commit": "da3fa71d97c95ebb53f135dfb82d0dc08c79197b"
+  "source_commit": "5204d397c0f008064a772deb4ed34969cefbbda7"
 }
