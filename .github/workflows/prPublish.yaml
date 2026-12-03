@@ -21,9 +21,14 @@ jobs:
           echo "$JAVA_HOME_17_X64/bin" >> $GITHUB_PATH
 
       - run: |
-          curl -sLO https://download.clojure.org/install/linux-install-1.11.1.1113.sh
-          chmod +x linux-install-1.11.1.1113.sh
-          sudo ./linux-install-1.11.1.1113.sh
+          for i in 1 2 3; do
+            curl -fsSLO https://download.clojure.org/install/linux-install-1.11.1.1113.sh \
+              && chmod +x linux-install-1.11.1.1113.sh \
+              && sudo ./linux-install-1.11.1.1113.sh \
+              && exit 0
+            echo "Installing Clojure failed, retrying in 20s"; sleep 20
+          done
+          exit 1
 
       - uses: actions/checkout@v6
         with:
@@ -58,7 +63,12 @@ jobs:
         id: pr-number
         run: echo "PR_NUMBER=$(cat pr-info/PR_NUMBER)" >> $GITHUB_OUTPUT
 
-      - run: clojure -P -M:firebase
+      - run: |
+          for i in 1 2 3; do
+            clojure -P -M:firebase && exit 0
+            echo "Fetching deps failed, retrying in 20s"; sleep 20
+          done
+          exit 1
         name: Fetch deps
 
       - name: Publish PR extension

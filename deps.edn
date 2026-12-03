@@ -1,4 +1,10 @@
-{:deps
+{;; Maven Central via Google's mirror, with repo1 as a fallback. repo1.maven.org
+ ;; rate-limits the shared IPs of GitHub-hosted runners (HTTP 429), which was
+ ;; failing builds and publishes. A lookup that fails on one falls back to the
+ ;; other, so resolution works as long as either is up.
+ :mvn/repos {"central"       {:url "https://maven-central.storage-download.googleapis.com/maven2/"}
+             "central-repo1" {:url "https://repo1.maven.org/maven2/"}}
+ :deps
  {clj-http/clj-http {:mvn/version "3.12.3"}
   cheshire/cheshire {:mvn/version "5.11.0"}}
  :aliases
