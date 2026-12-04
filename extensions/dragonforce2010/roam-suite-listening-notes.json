@@ -1,0 +1,14 @@
+{
+  "name": "Roam Suite: Listening Notes",
+  "short_description": "Take notes while you listen: a docked player for YouTube, podcasts, Apple Podcasts, audio and local files; press Option+Shift+T while typing to drop a replayable clip; review clips, transcripts and chapters.",
+  "author": "Michael Zhang",
+  "tags": [
+    "audio",
+    "youtube",
+    "podcast",
+    "notes"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-suite-listening-notes",
+  "source_repo": "https://github.com/dragonforce2010/roam-suite-listening-notes.git",
+  "source_commit": "375a9a753354f7006ab99b94ddcd3e3c86a05bec"
+}
