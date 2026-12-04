@@ -1,0 +1,15 @@
+{
+  "name": "Roam Power Namespace Tree",
+  "short_description": "A Logseq-style tree of your namespaced pages (Project/Alpha/Specs) in the left sidebar and on every parent page — expand, filter, jump, and create child pages in one click.",
+  "author": "Michael Zhang",
+  "tags": [
+    "namespace",
+    "navigation",
+    "sidebar",
+    "tree"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-power-namespace-tree",
+  "source_repo": "https://github.com/dragonforce2010/roam-power-namespace-tree.git",
+  "source_commit": "eef8cee87c09709e84d89f3fc96b68afcdc7f0de",
+  "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
+}
