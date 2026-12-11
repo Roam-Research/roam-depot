@@ -1,0 +1,9 @@
+{
+  "name": "Tabs and Panels",
+  "short_description": "Browser-style topbar tabs and split panels for Roam Research, adapting automatically to any light or dark theme.",
+  "author": "Harpreet Chima",
+  "tags": ["tabs", "panels", "split-panes", "navigation", "ui"],
+  "source_url": "https://github.com/harpreetchima/roam-tabs-and-panels",
+  "source_repo": "https://github.com/harpreetchima/roam-tabs-and-panels.git",
+  "source_commit": "981a21de44b5acade00264bc1c1eccc9d3fe42d7"
+}
