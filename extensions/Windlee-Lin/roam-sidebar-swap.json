@@ -1,0 +1,9 @@
+{
+  "name": "Sidebar Swap",
+  "short_description": "Add a one-click swap button to every right sidebar window header to swap it with the main window.",
+  "author": "Windlee",
+  "tags": ["sidebar", "navigation", "productivity", "workflow"],
+  "source_url": "https://github.com/Windlee-Lin/roam-sidebar-swap",
+  "source_repo": "https://github.com/Windlee-Lin/roam-sidebar-swap.git",
+  "source_commit": "311fdefa0f5a9efb138c30048a20f5e634c41b14"
+}
