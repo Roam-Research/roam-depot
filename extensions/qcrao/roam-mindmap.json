@@ -1,0 +1,10 @@
+{
+  "name": "Mind Map",
+  "short_description": "XMind-style mind maps for your Roam pages. Every topic is a real block: create, drag, fold, link, find, present and export, and the outline updates live.",
+  "author": "qcrao",
+  "tags": ["mind map", "visualization", "outline", "productivity"],
+  "source_url": "https://github.com/qcrao/roam-mindmap",
+  "source_repo": "https://github.com/qcrao/roam-mindmap.git",
+  "source_commit": "3eabf68a08ab5985205ad8481282b3d9e2416c73",
+  "stripe_account": "acct_1PJTCpQd6q6JNEre"
+}
