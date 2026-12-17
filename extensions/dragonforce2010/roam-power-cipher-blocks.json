@@ -1,0 +1,14 @@
+{
+  "name": "Roam Power Cipher Blocks",
+  "short_description": "End-to-end encrypt individual blocks with a passphrase. Roam's AI, MCP agents, search and collaborators only ever see ciphertext; you read your text after unlocking. AES-256-GCM in your browser.",
+  "author": "Michael Zhang",
+  "tags": [
+    "encryption",
+    "privacy",
+    "security"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-power-cipher-blocks",
+  "source_repo": "https://github.com/dragonforce2010/roam-power-cipher-blocks.git",
+  "source_commit": "da5095b7ed959bb26fd23c241b9859e8dae39148",
+  "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
+}
