@@ -1,0 +1,14 @@
+{
+  "name": "Roam Suite: Living Mindmap & PDF",
+  "short_description": "An editable mind map inside your page that changes your real outline (branch colours, three layouts, focus and find), plus PDF export with a live preview, binders and searchable text, made on your computer.",
+  "author": "Michael Zhang",
+  "tags": [
+    "mindmap",
+    "outline",
+    "pdf",
+    "export"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-suite-living-mindmap",
+  "source_repo": "https://github.com/dragonforce2010/roam-suite-living-mindmap.git",
+  "source_commit": "2e28d1450fe44d1a7b03094dea11ec1707bf8c89"
+}
