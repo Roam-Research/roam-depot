@@ -1,0 +1,9 @@
+{
+  "name": "Roam Power Themes 2.0",
+  "short_description": "33 beautiful light & dark themes with a live-preview gallery, per-theme customization and a text formatting toolbar",
+  "author": "Michael Zhang",
+  "tags": ["theme", "dark mode", "appearance", "css", "formatting"],
+  "source_url": "https://github.com/dragonforce2010/roam-power-themes-next",
+  "source_repo": "https://github.com/dragonforce2010/roam-power-themes-next.git",
+  "source_commit": "2e00f958e275c08a15087975225a6e145af9ad1e"
+}
