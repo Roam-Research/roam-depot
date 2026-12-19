@@ -1,0 +1,15 @@
+{
+  "name": "Roam Power AI Context Packer",
+  "short_description": "Turn pages and blocks into a clean, fold-aware, token-counted context pack for ChatGPT, Claude or any agent — with private blocks redacted. No API keys, nothing sent anywhere.",
+  "author": "Michael Zhang",
+  "tags": [
+    "ai",
+    "llm",
+    "export",
+    "privacy"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-power-context-packer",
+  "source_repo": "https://github.com/dragonforce2010/roam-power-context-packer.git",
+  "source_commit": "2c91e9056201a46aeaf4ead4d855b78d2062f2de",
+  "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
+}
