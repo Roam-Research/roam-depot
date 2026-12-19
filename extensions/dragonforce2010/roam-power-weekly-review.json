@@ -1,0 +1,15 @@
+{
+  "name": "Roam Power Weekly Review",
+  "short_description": "Your week in Roam on one screen — what you finished, what's still open, new pages, hot topics and highlights — then one click turns it into a Weekly Review page. Works with Roam AI, no API key needed.",
+  "author": "Michael Zhang",
+  "tags": [
+    "review",
+    "weekly",
+    "dashboard",
+    "productivity"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-power-weekly-review",
+  "source_repo": "https://github.com/dragonforce2010/roam-power-weekly-review.git",
+  "source_commit": "de570c22b40c59c9dfa89b3614b45f0f76ee3f3f",
+  "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
+}
