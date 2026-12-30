@@ -1,0 +1,15 @@
+{
+  "name": "Roam Power Inbox Triage",
+  "short_description": "Inbox zero for Roam: process everything you captured — #inbox tags, an Inbox page — one block at a time with single-key actions.",
+  "author": "Michael Zhang",
+  "tags": [
+    "inbox",
+    "gtd",
+    "productivity",
+    "keyboard"
+  ],
+  "source_url": "https://github.com/dragonforce2010/roam-power-inbox-triage",
+  "source_repo": "https://github.com/dragonforce2010/roam-power-inbox-triage.git",
+  "source_commit": "5a2f2be9dd83e4ea4a3319eaaa0c65579151dcc0",
+  "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
+}
