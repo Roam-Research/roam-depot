@@ -1,0 +1,16 @@
+{
+  "name": "Yap Offline Voice Dictation",
+  "short_description": "On-device voice dictation and audio file transcription into Roam blocks with local Custom Words and graph page-title spelling (100% offline transcription after initial download).",
+  "author": "O-mega Enterprise, Inc. (Yap)",
+  "tags": [
+    "dictation",
+    "voice",
+    "transcription",
+    "whisper",
+    "offline",
+    "audio"
+  ],
+  "source_url": "https://github.com/founden-bot/yap-roam",
+  "source_repo": "https://github.com/founden-bot/yap-roam.git",
+  "source_commit": "65a4928e5fadb270946e939a58982d814a958230"
+}
