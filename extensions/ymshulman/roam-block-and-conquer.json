@@ -1,0 +1,19 @@
+{
+  "name": "Block & Conquer",
+  "short_description": "Roam's missing planner. \nYour tasks in Roam have the context. Don't move them elsewhere! \nBlock & Conquer organizes your TODOs into categories and projects. Get ahead of your due dates: Decide early what to get done each month, then slot things into weeks and days. Build a weekly schedule first, then batch similar tasks into its timeblocks. Plus time tracking, stats, Gantt charts for larger projects, and collaboration for shared graphs.",
+  "author": "Michael Shulman",
+  "tags": [
+    "planning",
+    "tasks",
+    "todo",
+    "time blocking",
+    "time tracking",
+    "projects",
+    "calendar",
+    "productivity"
+  ],
+  "source_url": "https://github.com/ymshulman/roam-block-and-conquer",
+  "source_repo": "https://github.com/ymshulman/roam-block-and-conquer.git",
+  "source_commit": "06ece1509c84e1020a3b58af009c0a9566a6acf2",
+  "stripe_account": "acct_1UpvIlHKvydvLfKW"
+}
