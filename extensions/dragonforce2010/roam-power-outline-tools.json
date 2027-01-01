@@ -1,6 +1,6 @@
 {
   "name": "Roam Power Outline Tools",
-  "short_description": "The outline surgery Roam is missing: sort children (A→Z, by date, by TODO status…), split a paragraph into blocks, merge blocks, remove duplicates, flatten, and copy parent-only block refs — all undoable.",
+  "short_description": "Messy list? Sort it A to Z, by date or by to-do status. Split a paragraph into blocks, merge blocks, remove duplicates. Changed your mind? Undo.",
   "author": "Michael Zhang",
   "tags": [
     "outline",
@@ -10,6 +10,6 @@
   ],
   "source_url": "https://github.com/dragonforce2010/roam-power-outline-tools",
   "source_repo": "https://github.com/dragonforce2010/roam-power-outline-tools.git",
-  "source_commit": "828e96172e24f7f1b3944b1bdae58d6536530522",
+  "source_commit": "b9f8b14433e0e5ff03460b2ed57d6aa2b496d2b0",
   "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
 }
