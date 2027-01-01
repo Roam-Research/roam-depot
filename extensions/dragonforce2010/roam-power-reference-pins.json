@@ -1,6 +1,6 @@
 {
   "name": "Roam Power Reference Pins",
-  "short_description": "Pin the references that matter to the top of any page's Linked References. Pinned blocks render natively, stay editable, and stay first no matter how many references pile up.",
+  "short_description": "The one reference that matters is buried under 200 others. Pin it: it stays at the top of Linked References, and you can edit it right there.",
   "author": "Michael Zhang",
   "tags": [
     "references",
@@ -9,6 +9,6 @@
   ],
   "source_url": "https://github.com/dragonforce2010/roam-power-reference-pins",
   "source_repo": "https://github.com/dragonforce2010/roam-power-reference-pins.git",
-  "source_commit": "75a13171fd0da21673849b70c2ad77d3ea6934a9",
+  "source_commit": "b53c49552e4a32d05df63efebe3481e822ebea02",
   "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
 }
