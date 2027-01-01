@@ -1,6 +1,6 @@
 {
   "name": "Roam Power Template Hub",
-  "short_description": "A searchable gallery for all your Roam templates — organise them in roam/templates/ category pages, preview before inserting, and fill variables like ${input:Client} and ${today} in one form.",
+  "short_description": "Stop hunting for that template. Type /Template Hub, search, preview, fill in the blanks once, press Enter. Works with the roam/templates you already have.",
   "author": "Michael Zhang",
   "tags": [
     "templates",
@@ -9,6 +9,6 @@
   ],
   "source_url": "https://github.com/dragonforce2010/roam-power-template-hub",
   "source_repo": "https://github.com/dragonforce2010/roam-power-template-hub.git",
-  "source_commit": "ff12cd42056cb5fab0f3f80fa451dea800d913d9",
+  "source_commit": "718ff6acb4b40b2bc71c90d8be156cbcb078336c",
   "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
 }
