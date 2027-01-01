@@ -1,6 +1,6 @@
 {
   "name": "Roam Power Inbox Triage",
-  "short_description": "Inbox zero for Roam: process everything you captured — #inbox tags, an Inbox page — one block at a time with single-key actions.",
+  "short_description": "Your #inbox, one block at a time. Press T for a to-do, S to schedule, M to move, X to delete, and watch the pile shrink. Every step can be undone.",
   "author": "Michael Zhang",
   "tags": [
     "inbox",
@@ -10,6 +10,6 @@
   ],
   "source_url": "https://github.com/dragonforce2010/roam-power-inbox-triage",
   "source_repo": "https://github.com/dragonforce2010/roam-power-inbox-triage.git",
-  "source_commit": "5a2f2be9dd83e4ea4a3319eaaa0c65579151dcc0",
+  "source_commit": "2474e62a6e5ca6e40fcb316ce2961a632e2078e4",
   "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
 }
