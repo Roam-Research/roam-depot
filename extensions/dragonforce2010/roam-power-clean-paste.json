@@ -1,6 +1,6 @@
 {
   "name": "Roam Power Clean Paste",
-  "short_description": "Paste answers from ChatGPT, Claude, Gemini, Copilot or Perplexity and get clean Roam blocks: real headings and nesting, citations as links, tables and math that render — and no junk pages.",
+  "short_description": "Paste from ChatGPT, Claude, Gemini or Perplexity without the mess. Headings nest, tables and math render, citations become links, and #1 or C# no longer create junk pages.",
   "author": "Michael Zhang",
   "tags": [
     "paste",
@@ -10,6 +10,6 @@
   ],
   "source_url": "https://github.com/dragonforce2010/roam-power-clean-paste",
   "source_repo": "https://github.com/dragonforce2010/roam-power-clean-paste.git",
-  "source_commit": "886c9d4d183280b667d3407c60056a679bd6b541",
+  "source_commit": "e9920976d2daaf9dedd7c5172fda3c495ecc49fa",
   "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
 }
