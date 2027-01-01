@@ -1,6 +1,6 @@
 {
   "name": "Roam Power Pane Zoom",
-  "short_description": "Zoom the main page and the sidebars independently. Big comfortable text while you write, small dense references on the side — one click, remembered per device.",
+  "short_description": "Big text where you write, small text where you look things up. Zoom the main page and the sidebars separately, with − and + right in the top bar.",
   "author": "Michael Zhang",
   "tags": [
     "zoom",
@@ -10,6 +10,6 @@
   ],
   "source_url": "https://github.com/dragonforce2010/roam-power-pane-zoom",
   "source_repo": "https://github.com/dragonforce2010/roam-power-pane-zoom.git",
-  "source_commit": "d6832a4c3677c8a2d9cef143eb3c73b46eb4ee6b",
+  "source_commit": "a648e2ef12352a281ed0d05ddcbca10e980a2a03",
   "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
 }
