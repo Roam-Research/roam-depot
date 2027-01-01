@@ -1,10 +1,10 @@
 {
   "name": "Roam Power Themes",
-  "short_description": "This extension provides a lot of beautiful roam themes",
+  "short_description": "The original Power Themes: 36+ light and dark looks, from Dracula to Kortex. It gets no new features, so if you are new here, start with Roam Power Themes 2.0.",
   "author": "Michael Zhang",
   "tags": ["markdown"],
   "source_url": "https://github.com/dragonforce2010/roam-power-themes",
   "source_repo": "https://github.com/dragonforce2010/roam-power-themes.git",
-  "source_commit": "2a9f9bf8dc9c7febf29338649541d8f279401622",
+  "source_commit": "b75b9a3f6b04d52318b7e2fbcc53c6526c5fcec9",
   "stripe_account": "acct_1MI7MVQVLQeWv9Xo"
 }
