@@ -1,0 +1,9 @@
+{
+  "name": "Blackboard",
+  "short_description": "Spatial boards made of your real blocks. Arrange, group and connect them, then compile the board back into an outline.",
+  "author": "AaronJ16",
+  "tags": ["canvas", "whiteboard", "visual thinking", "spatial", "outlining", "writing"],
+  "source_url": "https://github.com/AaronJ16/roam-blackboard",
+  "source_repo": "https://github.com/AaronJ16/roam-blackboard.git",
+  "source_commit": "7d162058b80c2c4bd6ea6901fbe65e544316aee4"
+}
