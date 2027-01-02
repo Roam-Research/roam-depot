@@ -1,0 +1,9 @@
+{
+  "name": "Omarchy Theme Sync",
+  "short_description": "Sync Roam’s colors and light or dark mode with your Omarchy Linux desktop. Requires a separate, persistent local service.",
+  "author": "Harpreet Chima",
+  "tags": ["omarchy", "linux", "theme", "dark mode", "roam studio", "blueprint"],
+  "source_url": "https://github.com/harpreetchima/roam-omarchy-theme",
+  "source_repo": "https://github.com/harpreetchima/roam-omarchy-theme.git",
+  "source_commit": "52a601f99ecb7fdc52e497a99ee36da4afd6babb"
+}

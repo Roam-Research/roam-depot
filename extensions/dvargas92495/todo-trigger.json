@@ -5,6 +5,6 @@
   "tags": ["automations", "automate", "todos", "todo", "done", "trigger"],
   "source_url": "https://github.com/RoamJS/todo-trigger",
   "source_repo": "https://github.com/RoamJS/todo-trigger.git",
-  "source_commit": "408a720818b157b69345b560f615f84d9f16ca43",
+  "source_commit": "10ec25ed3742b8cf8f74f3bcacd30421a498a6d3",
   "stripe_account": "acct_1SvNcDHhjqZussBl"
 }

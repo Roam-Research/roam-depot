@@ -1,0 +1,9 @@
+{
+  "name": "Plexus Diagram",
+  "short_description": "A whiteboard for {{[[diagram]]}} blocks. Cards, sections, and connections stay real Roam blocks.",
+  "author": "Svyatoslav Kleshchev",
+  "tags": ["diagram", "whiteboard", "canvas", "blocks"],
+  "source_url": "https://github.com/Svyk/plexus-diagram",
+  "source_repo": "https://github.com/Svyk/plexus-diagram.git",
+  "source_commit": "9ef947abc2b7a06709835ce1a564c1edd03acf91"
+}
