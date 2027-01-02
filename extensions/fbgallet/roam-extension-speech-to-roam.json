@@ -1,10 +1,10 @@
 {
   "name": "Live AI",
-  "short_description": "Live voice transcription right in Roam blocks, table auto-completion, chat with linked references or query results, image generation & editing & analysis, reusable prompts & Skills, LLM council & debate, web search and more. Use any major LLM with your own API key or free local models.",
+  "short_description": "live voice transcription, table auto-completion in native menus, buttons to chat with linked references & query results, image generation, editing & analysis, 50 built-in prompts, custom prompts & Skills. Plus a Chat panel with easy context targeting (drag & drop blocks, page, sidebar...), web search, PDF, LLM debates. Any major LLM or local model.",
   "author": "Fabrice Gallet",
   "tags": ["speech-to-text", "voice", "transcription", "translation", "AI", "GPT", "Whisper", "Claude", "grok", "groq", "deepkseek", "chat", "post-processing", "context", "llm", "mcp", "critical thinking", "diagram", "pdf", "docx", "pptx"],
   "source_url": "https://github.com/fbgallet/roam-extension-live-ai-assistant",
   "source_repo": "https://github.com/fbgallet/roam-extension-live-ai-assistant.git",
-  "source_commit": "418715fe94c8d0459930e2c925efcea6eb1e9940",
+  "source_commit": "8d86da006899fc2b76d0c84210ab0f3939079ac3",
   "stripe_account": "acct_1LJHuRQerhPsAmG6"
 }
